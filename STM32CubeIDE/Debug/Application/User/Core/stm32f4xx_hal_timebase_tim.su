@@ -1,0 +1,3 @@
+C:/Users/arunm/Documents/MTES/Courses/Sem1/ESD/Assignments/SLA/ESD_SLA/Core/Src/stm32f4xx_hal_timebase_tim.c:41:19:HAL_InitTick	56	static
+C:/Users/arunm/Documents/MTES/Courses/Sem1/ESD/Assignments/SLA/ESD_SLA/Core/Src/stm32f4xx_hal_timebase_tim.c:111:6:HAL_SuspendTick	4	static
+C:/Users/arunm/Documents/MTES/Courses/Sem1/ESD/Assignments/SLA/ESD_SLA/Core/Src/stm32f4xx_hal_timebase_tim.c:123:6:HAL_ResumeTick	4	static

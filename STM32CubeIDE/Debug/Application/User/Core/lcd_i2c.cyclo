@@ -1,0 +1,9 @@
+../Application/User/Core/lcd_i2c.c:8:13:lcd_write	1
+../Application/User/Core/lcd_i2c.c:13:13:lcd_pulse	1
+../Application/User/Core/lcd_i2c.c:21:13:lcd_send	1
+../Application/User/Core/lcd_i2c.c:30:13:lcd_cmd	1
+../Application/User/Core/lcd_i2c.c:35:13:lcd_data	1
+../Application/User/Core/lcd_i2c.c:40:6:LCD_Init	1
+../Application/User/Core/lcd_i2c.c:53:6:LCD_Clear	1
+../Application/User/Core/lcd_i2c.c:59:6:LCD_SetCursor	2
+../Application/User/Core/lcd_i2c.c:65:6:LCD_Print	2
